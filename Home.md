@@ -22,7 +22,10 @@
 * les grands influenceurs commencent à partager leur utilisation du coaching
 * la vague du coaching à démarré
 * le domaine du coaching est en train d’exploser
-
+* la clef du succès c’est de pratiquer le coaching et de mettre des démonstrations en place
+* inconscient incompétent vers inconsciemment compétent
+* les modèles mentaux
+   * 
  
 
 
