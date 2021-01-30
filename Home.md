@@ -24,8 +24,10 @@
 * le domaine du coaching est en train d’exploser
 * la clef du succès c’est de pratiquer le coaching et de mettre des démonstrations en place
 * inconscient incompétent vers inconsciemment compétent
-* les modèles mentaux
-   * 
+* les modèles mentaux génère des intuitions
+   * le tunnel cognitif
+* la pratique ne rend pas excellent, la pratique te permet uniquement de passer de nul à normal. 
+* Anders Ericsson invente la pratique délibérée  
  
 
 
